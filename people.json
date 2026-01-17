@@ -1,0 +1,162 @@
+[
+  {
+    "gender": "female",
+    "firstName": "Elżbieta",
+    "lastName": "Kasza",
+    "age": 47,
+    "email": "Elżbieta.Kasza@gmail.com",
+    "phone": 438467105
+  },
+  {
+    "gender": "male",
+    "firstName": "Marek",
+    "lastName": "Wiśniewski",
+    "age": 34,
+    "email": "Marek.Wiśniewski@gmail.com",
+    "phone": 166125464
+  },
+  {
+    "gender": "male",
+    "firstName": "Krzysztof",
+    "lastName": "Wójcik",
+    "age": 24,
+    "email": "Krzysztof.Wójcik@gmail.com",
+    "phone": 944899436
+  },
+  {
+    "gender": "female",
+    "firstName": "Maria",
+    "lastName": "Kwiatokwski",
+    "age": 36,
+    "email": "Maria.Kwiatokwski@gmail.com",
+    "phone": 849828170
+  },
+  {
+    "gender": "female",
+    "firstName": "Katarzyna",
+    "lastName": "Zielonka",
+    "age": 28,
+    "email": "Katarzyna.Zielonka@gmail.com",
+    "phone": 847354008
+  },
+  {
+    "gender": "male",
+    "firstName": "Marcin",
+    "lastName": "Mazyrek",
+    "age": 58,
+    "email": "Marcin.Mazyrek@gmail.com",
+    "phone": 329430298
+  },
+  {
+    "gender": "female",
+    "firstName": "Elżbieta",
+    "lastName": "Wójcik",
+    "age": 26,
+    "email": "Elżbieta.Wójcik@gmail.com",
+    "phone": 520725513
+  },
+  {
+    "gender": "female",
+    "firstName": "Agnieszka",
+    "lastName": "Wiśniewski",
+    "age": 64,
+    "email": "Agnieszka.Wiśniewski@gmail.com",
+    "phone": 360452150
+  },
+  {
+    "gender": "male",
+    "firstName": "Krzysztof",
+    "lastName": "Kowalski",
+    "age": 54,
+    "email": "Krzysztof.Kowalski@gmail.com",
+    "phone": 667283714
+  },
+  {
+    "gender": "female",
+    "firstName": "Maria",
+    "lastName": "Bochenek",
+    "age": 24,
+    "email": "Maria.Bochenek@gmail.com",
+    "phone": 653630490
+  },
+  {
+    "gender": "male",
+    "firstName": "Zbyszek",
+    "lastName": "Wójcik",
+    "age": 42,
+    "email": "Zbyszek.Wójcik@gmail.com",
+    "phone": 642267826
+  },
+  {
+    "gender": "female",
+    "firstName": "Magdalena",
+    "lastName": "Kowalski",
+    "age": 42,
+    "email": "Magdalena.Kowalski@gmail.com",
+    "phone": 452157513
+  },
+  {
+    "gender": "female",
+    "firstName": "Beata",
+    "lastName": "Zielonka",
+    "age": 57,
+    "email": "Beata.Zielonka@gmail.com",
+    "phone": 701149679
+  },
+  {
+    "gender": "female",
+    "firstName": "Beata",
+    "lastName": "Wójcik",
+    "age": 32,
+    "email": "Beata.Wójcik@gmail.com",
+    "phone": 306990904
+  },
+  {
+    "gender": "male",
+    "firstName": "Paweł",
+    "lastName": "Mazyrek",
+    "age": 29,
+    "email": "Paweł.Mazyrek@gmail.com",
+    "phone": 986611381
+  },
+  {
+    "gender": "male",
+    "firstName": "Piotr",
+    "lastName": "Wójcik",
+    "age": 39,
+    "email": "Piotr.Wójcik@gmail.com",
+    "phone": 864936824
+  },
+  {
+    "gender": "male",
+    "firstName": "Jan",
+    "lastName": "Kaczmarek",
+    "age": 28,
+    "email": "Jan.Kaczmarek@gmail.com",
+    "phone": 901731658
+  },
+  {
+    "gender": "female",
+    "firstName": "Beata",
+    "lastName": "Zielonka",
+    "age": 24,
+    "email": "Beata.Zielonka@gmail.com",
+    "phone": 424110162
+  },
+  {
+    "gender": "male",
+    "firstName": "Krzysztof",
+    "lastName": "Kowalski",
+    "age": 49,
+    "email": "Krzysztof.Kowalski@gmail.com",
+    "phone": 446179822
+  },
+  {
+    "gender": "male",
+    "firstName": "Dawid",
+    "lastName": "Mazyrek",
+    "age": 42,
+    "email": "Dawid.Mazyrek@gmail.com",
+    "phone": 650699314
+  }
+]
